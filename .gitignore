@@ -1,0 +1,21 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.remotion/
+remotion-3d/out/
+
+# Large rendered videos & raw copyrighted audio sources
+*.mp4
+*.mp3
+*.wav
+
+# Personal photos / reference clips
+WhatsApp Image*
+WhatsApp Video*
+Download.mp4
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini

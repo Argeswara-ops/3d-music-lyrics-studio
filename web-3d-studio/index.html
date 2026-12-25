@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mother's Day 3D Edit Studio — Three.js + WebGL</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="badge">THREE.JS 3D STUDIO</span>
+        <h1>Mother's Day 3D Edit</h1>
+        <p>Live interactive 3D WebGL editor &amp; video exporter</p>
+      </div>
+
+      <div class="control-group">
+        <label>Preset Lagu &amp; Gaya</label>
+        <div class="btn-row">
+          <button id="btn-hannah" class="pill active">Hannah Montana (60s Dreamy)</button>
+          <button id="btn-mama" class="pill">A Song For Mama (60s)</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>Rasio Video</label>
+        <div class="btn-row">
+          <button id="btn-916" class="pill active">9:16 Vertical</button>
+          <button id="btn-169" class="pill">16:9 Landscape</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>Playback &amp; Timeline (<span id="time-label">0.00s / 24.00s</span>)</label>
+        <input id="scrubber" type="range" min="0" max="24" step="0.01" value="0" />
+        <div class="btn-row">
+          <button id="btn-play" class="primary">Play + Audio</button>
+          <button id="btn-reset" class="secondary">Reset 0s</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>Ornamen 3D (Hati, Kelopak, Halo, Bintang): <span id="val-orn">100%</span></label>
+        <input id="slider-orn" type="range" min="0" max="150" value="100" />
+
+        <label>Intensitas Flash Cut AM: <span id="val-flash">100%</span></label>
+        <input id="slider-flash" type="range" min="0" max="150" value="100" />
+
+        <label>Intensitas Gerak Kamera 3D: <span id="val-motion">100%</span></label>
+        <input id="slider-motion" type="range" min="30" max="160" value="100" />
+      </div>
+
+      <div class="control-group">
+        <label>Export Video Langsung dari Browser</label>
+        <button id="btn-export" class="export-btn">Record &amp; Download Video (.webm)</button>
+        <p id="export-status" class="hint">Siap diputar real-time di 60 fps.</p>
+      </div>
+    </aside>
+
+    <main class="stage-wrap">
+      <div id="stage-frame" class="stage-frame ratio-916">
+        <canvas id="gl-canvas"></canvas>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

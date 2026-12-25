@@ -1,0 +1,24 @@
+{
+  "name": "mothers-day-remotion-3d",
+  "version": "1.0.0",
+  "description": "Remotion + React + Three.js 3D Mother's Day Video Project",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:hannah-916": "remotion render src/index.ts HannahMontana916 out/Hannah-9x16.mp4",
+    "render:hannah-169": "remotion render src/index.ts HannahMontana169 out/Hannah-16x9.mp4",
+    "render:mama-916": "remotion render src/index.ts SongForMama916 out/Mama-9x16.mp4",
+    "render:mama-169": "remotion render src/index.ts SongForMama169 out/Mama-16x9.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/three": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}
